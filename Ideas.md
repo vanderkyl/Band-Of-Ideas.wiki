@@ -1,4 +1,4 @@
-# BOI Ideas
+# Ideas - Band Of Ideas
 
 ### Enhancements:
 * Start commenting extensively on code.
