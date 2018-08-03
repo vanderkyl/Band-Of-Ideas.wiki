@@ -7,3 +7,4 @@
 
 ### TODOs:
 * Refactoring code
+* Secure the website
